@@ -1,0 +1,9 @@
+view "root" {
+match-destinations { 2001:db8:c::51; 172.16.12.51; };
+recursion no;
+  zone "." IN {
+    type master;
+    file "/etc/bind/db.root";
+    allow-transfer { none; };
+  };
+};
