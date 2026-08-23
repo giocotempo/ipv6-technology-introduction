@@ -365,7 +365,3 @@ Contributions are welcome! Please:
 ## License
 
 This project is provided for educational purposes.
-
-## Author
-
-SOICHI0826
